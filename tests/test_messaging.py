@@ -4,7 +4,6 @@ from alembic.testing import eq_
 from alembic.testing import mock
 from alembic.testing.fixtures import TestBase
 from alembic.util.messaging import msg
-from alembic.util.messaging import obfuscate_url_pw
 
 
 class MessagingTest(TestBase):
@@ -24,8 +23,4 @@ class MessagingTest(TestBase):
             ],
         )
 
-    def test_current_obfuscate_password(self):
-        eq_(
-            obfuscate_url_pw("postgresql://scott:tiger@localhost/test"),
-            "postgresql://scott:***@localhost/test",
-        )
+

@@ -73,8 +73,7 @@ def err(message: str, quiet: bool = False) -> None:
     sys.exit(-1)
 
 
-def obfuscate_url_pw(input_url: str) -> str:
-    return url.make_url(input_url).render_as_string(hide_password=True)
+
 
 
 def warn(msg: str, stacklevel: int = 2) -> None:

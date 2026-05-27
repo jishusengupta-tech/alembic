@@ -21,7 +21,7 @@ from .langhelpers import unique_list as unique_list
 from .messaging import err as err
 from .messaging import format_as_comma as format_as_comma
 from .messaging import msg as msg
-from .messaging import obfuscate_url_pw as obfuscate_url_pw
+
 from .messaging import status as status
 from .messaging import warn as warn
 from .messaging import warn_deprecated as warn_deprecated

@@ -710,7 +710,7 @@ def current(
         if verbose:
             config.print_stdout(
                 "Current revision(s) for %s:",
-                util.obfuscate_url_pw(context.connection.engine.url),
+                context.connection.engine.url,
             )
         if check_heads and (
             set(context.get_current_heads()) != set(script.get_heads())
